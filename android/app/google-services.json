@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "186898076184",
+    "project_id": "rasa-app-fcefe",
+    "storage_bucket": "rasa-app-fcefe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:186898076184:android:1aedff866149d85823a96d",
+        "android_client_info": {
+          "package_name": "com.example.rasa_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaJ7SIMpjrQrdN2HY9THpL1vBYm7zjn8I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
